@@ -1,6 +1,6 @@
 # ❄️ Hey, I'm *Luckychiller*! ❄️
 
-🚀 Developer | Tech Explorer | Eternal Learner 🚀
+🚀 Developer | Software Engineer 🚀
 
 Welcome to my corner of the internet! I’m all about taking on challenges, creating clean solutions, and making the tech world a little bit cooler. Friends call me *Luckychiller*, and I bring a laid-back vibe to coding, without ever losing the edge.
 
