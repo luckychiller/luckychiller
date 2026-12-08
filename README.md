@@ -2,7 +2,7 @@
 
 **Backend & full-stack engineer** · Kampala, Uganda · **Open to new roles** (remote or relocation)
 
-I build backend systems for financial services (integration middleware, credit scoring, reconciliation), and I like the whole journey from architecture to production. In 2026 I went from engineering apprentice to Technical Lead to Engineering Supervisor in 8 months at E&M Technology House, while still writing code every day.
+I build backend systems for financial services (integration middleware, credit scoring, reconciliation), and I like the whole journey from architecture to production.
 
 Outside work I build things to understand them: inference engines, distributed systems, data pipelines and ML models.
 
@@ -25,13 +25,6 @@ Outside work I build things to understand them: inference engines, distributed s
 - **[compression](https://github.com/luckychiller/compression)**: transparent compression filesystem in C++17 (FUSE) with LZ4, Zstandard and LZMA backends.
 - **[Chess-Engine](https://github.com/luckychiller/Chess-Engine)**: residual CNN with policy and value heads, Monte Carlo Tree Search and alpha-beta search, trained with Stockfish supervision and self-play.
 - **[Multilingual Audio & Text Processing](https://github.com/luckychiller/Multilingual-Audio-And-Text-Processing-System)**: my BSc thesis. Whisper transcription, MarianMT translation, BART summarisation and language detection.
-
-## At work
-
-- Architected **IntegrateX** (integration middleware) and **Amani** (financial operational intelligence); still build their backend services.
-- Built a **credit scoring engine** with configurable rules and decision workflows, and the parser and AI service for a **reconciliation engine**.
-- Wrote the engineering-wide **SDLC standard**: Conventional Commits, ADRs, branching strategy, Definition of Done, mandatory peer review.
-- Mentor developers across Java/Kafka, React/TypeScript, Python, Node.js and SQL.
 
 ## How I work
 
